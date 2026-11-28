@@ -148,7 +148,7 @@ strong {
   margin-top: 28px;
 }
 
-.page h1 .first {
+.page h1.name {
   color: var(--blue);
 }
 
